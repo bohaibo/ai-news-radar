@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:02:38.831246Z",
+  "generated_at": "2026-12-12T08:49:34.322187Z",
   "date": "2026-12-12",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-11T21:58:36.668211Z"
+      "observed_at": "2026-12-12T08:45:55.813469Z"
     },
     {
-      "id": "project_32f31e9c9778",
-      "project_name": "Nico",
-      "url": "https://www.producthunt.com/products/nico-2",
-      "summary": "AI desktop buddy. Share your screen, talk about anything.",
+      "id": "project_fd5b51b9e0f8",
+      "project_name": "Roma",
+      "url": "https://www.producthunt.com/products/roma-2",
+      "summary": "The to-do list for your AI agents",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「AI desktop buddy. Share your screen, talk about anything」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"AI desktop buddy. Share your screen, talk about anything\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-10T04:15:53Z",
-      "updated_at": "2026-12-11T22:02:00Z",
+      "recommend_reason_zh": "体验它主打的「The to-do list for your AI agents」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"The to-do list for your AI agents\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-11T15:47:27Z",
+      "updated_at": "2026-12-12T08:45:59Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-11T22:02:28.449172Z"
+      "observed_at": "2026-12-12T08:49:24.207043Z"
     },
     {
       "id": "project_6426decba2ef",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-11T21:58:36.668211Z"
+      "observed_at": "2026-12-12T08:45:55.813469Z"
     },
     {
-      "id": "project_48c8b715073a",
-      "project_name": "Exa 3.1",
-      "url": "https://www.producthunt.com/products/exa-ai",
-      "summary": "Faster search for AI agents, with a bigger structured index",
+      "id": "project_bedf05a79990",
+      "project_name": "Weaver",
+      "url": "https://www.producthunt.com/products/weaver-5",
+      "summary": "Your proactive AI agent for email and message",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Faster search for AI agents, with a bigger structured index」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Faster search for AI agents, with a bigger structured index\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-10T19:13:47Z",
-      "updated_at": "2026-12-11T21:17:34Z",
+      "recommend_reason_zh": "体验它主打的「Your proactive AI agent for email and message」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Your proactive AI agent for email and message\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-11T01:56:00Z",
+      "updated_at": "2026-12-12T08:47:54Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-11T22:02:28.449172Z"
+      "observed_at": "2026-12-12T08:49:24.207043Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 15,
-      "duration_ms": 1102,
+      "duration_ms": 946,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 81,
+      "duration_ms": 153,
       "error": null
     }
   ]
