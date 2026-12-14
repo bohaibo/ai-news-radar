@@ -5,8 +5,72 @@
 <link>https://news.learnprompt.pro/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 15:39:43 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 22:40:41 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/en/feed.xml"/>
+<item>
+<title>Meet Skydive</title>
+<link>https://openai.com/index/meet-skydive</link>
+<guid isPermaLink="true">https://openai.com/index/meet-skydive</guid>
+<description>Meet Skydive (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 19:34:36 +0000</pubDate>
+</item>
+<item>
+<title>Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
+<link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/programmatic-inference</guid>
+<description>Programmatic Inference: Compiling Requests into Self-Verifying Programs (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 21:49:44 +0000</pubDate>
+</item>
+<item>
+<title>npm to end direct publishing with bypass-2FA tokens</title>
+<link>https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</guid>
+<description>npm to end direct publishing with bypass-2FA tokens (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 20:10:38 +0000</pubDate>
+</item>
+<item>
+<title>Skydive in the ChatGPT desktop app for Mac</title>
+<link>https://developers.openai.com/codex/changelog</link>
+<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
+<description>Skydive in the ChatGPT desktop app for Mac (OpenAI Codex Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
+<link>https://openai.com/index/norad-tracks-santa-2026</link>
+<guid isPermaLink="true">https://openai.com/index/norad-tracks-santa-2026</guid>
+<description>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Package firewall now supports Python packages</title>
+<link>https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages</guid>
+<description>Package firewall now supports Python packages (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 18:23:16 +0000</pubDate>
+</item>
+<item>
+<title>Chat and Work are now in one place</title>
+<link>https://developers.openai.com/codex/changelog</link>
+<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
+<description>Chat and Work are now in one place (OpenAI Codex Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Is insurance the answer?</title>
+<link>https://openai.com/index/is-insurance-the-answer</link>
+<guid isPermaLink="true">https://openai.com/index/is-insurance-the-answer</guid>
+<description>Is insurance the answer? (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+</item>
 <item>
 <title>OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic</title>
 <link>https://www.aibase.com/news/32886</link>
@@ -22,6 +86,14 @@
 <description>澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 14 Dec 2026 15:39:43 +0000</pubDate>
+</item>
+<item>
+<title>At CodeRabbit, a designer turns ideas into software with Codex</title>
+<link>https://openai.com/business/customer-stories/coderabbit-design-production-codex</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/coderabbit-design-production-codex</guid>
+<description>At CodeRabbit, a designer turns ideas into software with Codex (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体</title>
@@ -48,20 +120,28 @@
 <pubDate>Mon, 14 Dec 2026 15:14:43 +0000</pubDate>
 </item>
 <item>
+<title>Jason AI 2.0 — A GTM team of nine specialists inside your AI agent</title>
+<link>https://www.producthunt.com/products/reply-io</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/reply-io</guid>
+<description>A GTM team of nine specialists inside your AI agent (Product Hunt)</description>
+<category>Multi-source buzz</category>
+<pubDate>Mon, 14 Dec 2026 22:21:42 +0000</pubDate>
+</item>
+<item>
+<title>Authors say Meta planned book-scanning operation to train AI on millions of titles</title>
+<link>https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning</link>
+<guid isPermaLink="true">https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning</guid>
+<description>Authors say Meta planned book-scanning operation to train AI on millions of titles (The Verge)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 14 Dec 2026 15:27:04 +0000</pubDate>
+</item>
+<item>
 <title>AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍</title>
 <link>https://www.aibase.com/news/32871</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32871</guid>
 <description>AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 14 Dec 2026 07:03:19 +0000</pubDate>
-</item>
-<item>
-<title>Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent</title>
-<link>https://www.producthunt.com/products/reply-io</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/reply-io</guid>
-<description>A GTM team of nine specialists inside your AI agent (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 14 Dec 2026 15:41:58 +0000</pubDate>
 </item>
 <item>
 <title>openai/openai-cookbook — Examples and guides for using the OpenAI API</title>
@@ -72,100 +152,20 @@
 <pubDate>Mon, 14 Dec 2026 15:43:20 +0000</pubDate>
 </item>
 <item>
+<title>使用一小时后，DeepSeek v4.1 Flash 1214</title>
+<link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+<guid isPermaLink="true">https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</guid>
+<description>使用一小时后，DeepSeek v4.1 Flash 1214 (openrouter.ai)</description>
+<category>Multi-source buzz</category>
+<pubDate>Mon, 14 Dec 2026 19:02:48 +0000</pubDate>
+</item>
+<item>
 <title>年轻观众对 AI 制作的内容兴趣正在减退</title>
 <link>https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content</link>
 <guid isPermaLink="true">https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content</guid>
 <description>年轻观众对 AI 制作的内容兴趣正在减退 (kidscreen.com)</description>
 <category>Multi-source buzz</category>
 <pubDate>Mon, 14 Dec 2026 03:51:32 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理</title>
-<link>https://www.aibase.com/news/32869</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32869</guid>
-<description>Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 14 Dec 2026 07:03:19 +0000</pubDate>
-</item>
-<item>
-<title>openai/skills — Skills Catalog for Codex</title>
-<link>https://github.com/openai/skills</link>
-<guid isPermaLink="true">https://github.com/openai/skills</guid>
-<description>Skills Catalog for Codex (GitHub Trending)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 14 Dec 2026 15:43:20 +0000</pubDate>
-</item>
-<item>
-<title>Gemini Transcribe 1 &amp; Live 1 — Google's speech-to-text for live calls and long recordings</title>
-<link>https://www.producthunt.com/products/gemini-6</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/gemini-6</guid>
-<description>Google's speech-to-text for live calls and long recordings (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 14 Dec 2026 13:53:27 +0000</pubDate>
-</item>
-<item>
-<title>DeepSeek-v4.1-Flash-1214</title>
-<link>https://api-docs.deepseek.com/zh-cn/updates</link>
-<guid isPermaLink="true">https://api-docs.deepseek.com/zh-cn/updates</guid>
-<description>DeepSeek-v4.1-Flash-1214 (api-docs.deepseek.com)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 14 Dec 2026 13:10:40 +0000</pubDate>
-</item>
-<item>
-<title>Radio ga ga replaces screens with analog dials and e-ink display for AI audio</title>
-<link>https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio</link>
-<guid isPermaLink="true">https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio</guid>
-<description>Radio ga ga replaces screens with analog dials and e-ink display for AI audio (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 14 Dec 2026 12:20:10 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线</title>
-<link>https://www.aibase.com/news/32872</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32872</guid>
-<description>OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 14 Dec 2026 07:03:19 +0000</pubDate>
-</item>
-<item>
-<title>AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延</title>
-<link>https://www.air.security/blog-posts/ai-hulud</link>
-<guid isPermaLink="true">https://www.air.security/blog-posts/ai-hulud</guid>
-<description>AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延 (www.air.security)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 14 Dec 2026 11:18:44 +0000</pubDate>
-</item>
-<item>
-<title>AI每15天就能写出相当于整个公共互联网的内容</title>
-<link>https://www.sid.ai/research/llm-output-vs-human-text</link>
-<guid isPermaLink="true">https://www.sid.ai/research/llm-output-vs-human-text</guid>
-<description>AI每15天就能写出相当于整个公共互联网的内容 (www.sid.ai)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sun, 13 Dec 2026 20:23:46 +0000</pubDate>
-</item>
-<item>
-<title>Free AI Mastering — AI mastering that runs in your browser – no upload to master</title>
-<link>https://www.producthunt.com/products/free-ai-mastering</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/free-ai-mastering</guid>
-<description>AI mastering that runs in your browser – no upload to master (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 14 Dec 2026 06:45:12 +0000</pubDate>
-</item>
-<item>
-<title>注册资本约8745万!快手可灵AI关联公司更名为股份有限公司</title>
-<link>https://www.aibase.com/news/32878</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32878</guid>
-<description>注册资本约8745万!快手可灵AI关联公司更名为股份有限公司 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 14 Dec 2026 07:03:19 +0000</pubDate>
-</item>
-<item>
-<title>AlexsJones/llmfit — Hundreds of models &amp; providers. One command to find what runs on your hardware.</title>
-<link>https://github.com/AlexsJones/llmfit</link>
-<guid isPermaLink="true">https://github.com/AlexsJones/llmfit</guid>
-<description>Hundreds of models &amp; providers. One command to find what runs on your hardware. (GitHub Trending)</description>
-<category>Worth watching</category>
-<pubDate>Sun, 13 Dec 2026 16:12:19 +0000</pubDate>
 </item>
 </channel>
 </rss>
