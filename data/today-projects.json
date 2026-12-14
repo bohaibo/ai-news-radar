@@ -1,8 +1,36 @@
 {
-  "generated_at": "2026-12-14T07:06:53.696765Z",
+  "generated_at": "2026-12-14T15:43:31.821655Z",
   "date": "2026-12-14",
   "total_items": 4,
   "items": [
+    {
+      "id": "project_8898dc1fb352",
+      "project_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "site_id": "github_trending",
+      "site_name": "GitHub Trending",
+      "recommend_reason_zh": "用一段自己的素材试试 AI 视频剪辑，看看能否减少手工操作。",
+      "recommend_reason_en": "Try its AI video editing on your own footage and see whether it cuts down manual work.",
+      "published_at": null,
+      "updated_at": null,
+      "recency_basis": null,
+      "observed_at": "2026-12-14T15:39:43.953767Z"
+    },
+    {
+      "id": "project_da692af8d192",
+      "project_name": "Jason AI GTM Harness",
+      "url": "https://www.producthunt.com/products/reply-io",
+      "summary": "A GTM team of nine specialists inside your AI agent",
+      "site_id": "producthunt",
+      "site_name": "Product Hunt",
+      "recommend_reason_zh": "体验它主打的「A GTM team of nine specialists inside your AI agent」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"A GTM team of nine specialists inside your AI agent\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-03T09:41:19Z",
+      "updated_at": "2026-12-14T15:41:58Z",
+      "recency_basis": "updated_at",
+      "observed_at": "2026-12-14T15:43:22.235156Z"
+    },
     {
       "id": "project_c4764ac37ccd",
       "project_name": "mksglu/context-mode",
@@ -15,49 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-14T07:03:19.792350Z"
+      "observed_at": "2026-12-14T15:39:43.953767Z"
     },
     {
-      "id": "project_33d892f8268c",
-      "project_name": "Oriancy StackGuard",
-      "url": "https://www.producthunt.com/products/oriancy-stackguard",
-      "summary": "Offline AST security linter + Auto-Fix for MCP & Docker",
+      "id": "project_7d784ed8cba0",
+      "project_name": "CodeRabbit v2 Review Harness",
+      "url": "https://www.producthunt.com/products/coderabbit",
+      "summary": "Pay-per-review AI code checks with deeper codebase tracing",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Offline AST security linter + Auto-Fix for MCP & Docker」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Offline AST security linter + Auto-Fix for MCP & Docker\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-11T16:56:59Z",
-      "updated_at": "2026-12-14T06:21:24Z",
+      "recommend_reason_zh": "体验它主打的「Pay-per-review AI code checks with deeper codebase tracing」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Pay-per-review AI code checks with deeper codebase tracing\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-08T15:29:23Z",
+      "updated_at": "2026-12-14T14:59:15Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-14T07:06:44.251703Z"
-    },
-    {
-      "id": "project_dbd5adafc407",
-      "project_name": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "site_id": "github_trending",
-      "site_name": "GitHub Trending",
-      "recommend_reason_zh": "ponytail让AI代理像最懒的资深开发者那样思考，信奉最好的代码是没写过的代码，适合想减少冗余实现的你打开体验。",
-      "recommend_reason_en": "DietrichGebert/ponytail makes your AI agent think like a lazy senior developer who values not writing code, so it is worth opening for a minimalist coding mindset.",
-      "published_at": null,
-      "updated_at": null,
-      "recency_basis": null,
-      "observed_at": "2026-12-14T07:03:19.792350Z"
-    },
-    {
-      "id": "project_108cd114a8f6",
-      "project_name": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "site_id": "producthunt",
-      "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「AI mastering that runs in your browser – no upload to master」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"AI mastering that runs in your browser – no upload to master\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-12T06:51:14Z",
-      "updated_at": "2026-12-14T06:45:12Z",
-      "recency_basis": "updated_at",
-      "observed_at": "2026-12-14T07:06:44.251703Z"
+      "observed_at": "2026-12-14T15:43:22.235156Z"
     }
   ],
   "sources": [
@@ -65,16 +65,16 @@
       "site_id": "github_trending",
       "site_name": "GitHub Trending",
       "ok": true,
-      "item_count": 12,
-      "duration_ms": 1217,
+      "item_count": 13,
+      "duration_ms": 1310,
       "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 50,
-      "duration_ms": 155,
+      "item_count": 49,
+      "duration_ms": 179,
       "error": null
     }
   ]
