@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:40:41.008089Z",
+  "generated_at": "2026-12-15T13:18:44.468581Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -118,15 +118,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8902,
-      "importance": 0.8902,
-      "importance_score": 0.8902,
+      "score": 0.8582,
+      "importance": 0.8582,
+      "importance_score": 0.8582,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9347,
+        "recency": 0.7566,
         "story_heat": 0.5
       },
       "category": "official",
@@ -154,7 +154,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     },
     {
@@ -206,15 +206,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8578,
-      "importance": 0.8578,
-      "importance_score": 0.8578,
+      "score": 0.8239,
+      "importance": 0.8239,
+      "importance_score": 0.8239,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9878,
+        "recency": 0.7996,
         "story_heat": 0.0
       },
       "category": "official",
@@ -241,7 +241,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     },
     {
@@ -293,15 +293,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8376,
-      "importance": 0.8376,
-      "importance_score": 0.8376,
+      "score": 0.8045,
+      "importance": 0.8045,
+      "importance_score": 0.8045,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9645,
+        "recency": 0.7808,
         "story_heat": 0.0
       },
       "category": "official",
@@ -328,94 +328,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
-      }
-    },
-    {
-      "story_id": "story_4682101ef5bf",
-      "title": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive / Skydive in the ChatGPT desktop app for Mac",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "2b888eba37149995506846392b5fa23e0076d267",
-          "title": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive / Skydive in the ChatGPT desktop app for Mac",
-          "title_zh": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive",
-          "title_en": "Skydive in the ChatGPT desktop app for Mac",
-          "title_original": "Skydive in the ChatGPT desktop app for Mac",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI Codex Changelog"
-      ],
-      "items": [
-        {
-          "id": "2b888eba37149995506846392b5fa23e0076d267",
-          "title": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive / Skydive in the ChatGPT desktop app for Mac",
-          "title_zh": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive",
-          "title_en": "Skydive in the ChatGPT desktop app for Mac",
-          "title_original": "Skydive in the ChatGPT desktop app for Mac",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8197,
-      "importance": 0.8197,
-      "importance_score": 0.8197,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 1.0,
-        "recency": 0.7207,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T00:00:00Z",
-      "latest_at": "2026-12-14T00:00:00Z",
-      "primary_item": {
-        "id": "2b888eba37149995506846392b5fa23e0076d267",
-        "title": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive / Skydive in the ChatGPT desktop app for Mac",
-        "title_zh": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive",
-        "title_en": "Skydive in the ChatGPT desktop app for Mac",
-        "title_original": "Skydive in the ChatGPT desktop app for Mac",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     },
     {
@@ -467,15 +380,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8452,
-      "importance": 0.8452,
-      "importance_score": 0.8452,
+      "score": 0.8122,
+      "importance": 0.8122,
+      "importance_score": 0.8122,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9621,
+        "recency": 0.7788,
         "story_heat": 0.0
       },
       "category": "official",
@@ -502,7 +415,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     },
     {
@@ -554,15 +467,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8332,
-      "importance": 0.8332,
-      "importance_score": 0.8332,
+      "score": 0.801,
+      "importance": 0.801,
+      "importance_score": 0.801,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9399,
+        "recency": 0.7609,
         "story_heat": 0.0
       },
       "category": "official",
@@ -589,94 +502,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     },
     {
-      "story_id": "story_efc6b6dd5e58",
-      "title": "聊天和工作现在集中在一处 / Chat and Work are now in one place",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_0721cefa378a",
+      "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+      "url": "https://www.aibase.com/news/32906",
+      "primary_url": "https://www.aibase.com/news/32906",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "61efa2950d855e3bdc7abcce33ae929fbec07c18",
-          "title": "聊天和工作现在集中在一处 / Chat and Work are now in one place",
-          "title_zh": "聊天和工作现在集中在一处",
-          "title_en": "Chat and Work are now in one place",
-          "title_original": "Chat and Work are now in one place",
+          "id": "414600052af2cce023b5b1957a739da5148ca9b1",
+          "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "title_zh": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "title_en": null,
+          "title_original": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
+          "url": "https://www.aibase.com/news/32906",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T13:18:44.468581Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI Codex Changelog"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "61efa2950d855e3bdc7abcce33ae929fbec07c18",
-          "title": "聊天和工作现在集中在一处 / Chat and Work are now in one place",
-          "title_zh": "聊天和工作现在集中在一处",
-          "title_en": "Chat and Work are now in one place",
-          "title_original": "Chat and Work are now in one place",
+          "id": "414600052af2cce023b5b1957a739da5148ca9b1",
+          "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "title_zh": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "title_en": null,
+          "title_original": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
+          "url": "https://www.aibase.com/news/32906",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T13:18:44.468581Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8157,
-      "importance": 0.8157,
-      "importance_score": 0.8157,
-      "importance_label": "官方更新",
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.7207,
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T00:00:00Z",
-      "latest_at": "2026-12-14T00:00:00Z",
+      "earliest_at": "2026-12-15T13:18:44.468581Z",
+      "latest_at": "2026-12-15T13:18:44.468581Z",
       "primary_item": {
-        "id": "61efa2950d855e3bdc7abcce33ae929fbec07c18",
-        "title": "聊天和工作现在集中在一处 / Chat and Work are now in one place",
-        "title_zh": "聊天和工作现在集中在一处",
-        "title_en": "Chat and Work are now in one place",
-        "title_original": "Chat and Work are now in one place",
+        "id": "414600052af2cce023b5b1957a739da5148ca9b1",
+        "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+        "title_zh": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+        "title_en": null,
+        "title_original": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
-        "source_name": "Official AI Updates"
+        "url": "https://www.aibase.com/news/32906",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     },
     {
@@ -728,15 +640,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8402,
-      "importance": 0.8402,
-      "importance_score": 0.8402,
+      "score": 0.8082,
+      "importance": 0.8082,
+      "importance_score": 0.8082,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9347,
+        "recency": 0.7566,
         "story_heat": 0.0
       },
       "category": "official",
@@ -763,30 +675,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     },
     {
-      "story_id": "story_2d13bad573f4",
-      "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-      "url": "https://www.aibase.com/news/32886",
-      "primary_url": "https://www.aibase.com/news/32886",
+      "story_id": "story_aa69703d86a3",
+      "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+      "url": "https://www.aibase.com/news/32907",
+      "primary_url": "https://www.aibase.com/news/32907",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-          "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-          "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "id": "0c8beac3d29021fb638b0241cf5c793f5a91884a",
+          "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+          "title_zh": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
           "title_en": null,
-          "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "title_original": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32886",
+          "url": "https://www.aibase.com/news/32907",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T15:39:43.953767Z",
+          "published_at": "2026-12-15T13:18:44.468581Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -797,33 +709,33 @@
       ],
       "items": [
         {
-          "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-          "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-          "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "id": "0c8beac3d29021fb638b0241cf5c793f5a91884a",
+          "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+          "title_zh": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
           "title_en": null,
-          "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "title_original": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32886",
+          "url": "https://www.aibase.com/news/32907",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T15:39:43.953767Z",
+          "published_at": "2026-12-15T13:18:44.468581Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9037,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -831,17 +743,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T15:39:43.953767Z",
-      "latest_at": "2026-12-14T15:39:43.953767Z",
+      "earliest_at": "2026-12-15T13:18:44.468581Z",
+      "latest_at": "2026-12-15T13:18:44.468581Z",
       "primary_item": {
-        "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-        "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-        "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+        "id": "0c8beac3d29021fb638b0241cf5c793f5a91884a",
+        "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+        "title_zh": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
         "title_en": null,
-        "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+        "title_original": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32886",
+        "url": "https://www.aibase.com/news/32907",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -849,30 +761,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     },
     {
-      "story_id": "story_90e3aaac201d",
-      "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-      "url": "https://www.aibase.com/news/32885",
-      "primary_url": "https://www.aibase.com/news/32885",
+      "story_id": "story_e10ae7f4d7dd",
+      "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+      "url": "https://www.aibase.com/news/32908",
+      "primary_url": "https://www.aibase.com/news/32908",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-          "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-          "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "id": "fa0ed559dec4156ab32fcfe4ee96d5c4e56583c3",
+          "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+          "title_zh": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
           "title_en": null,
-          "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "title_original": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32885",
+          "url": "https://www.aibase.com/news/32908",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T15:39:43.953767Z",
+          "published_at": "2026-12-15T13:18:44.468581Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -883,33 +795,33 @@
       ],
       "items": [
         {
-          "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-          "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-          "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "id": "fa0ed559dec4156ab32fcfe4ee96d5c4e56583c3",
+          "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+          "title_zh": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
           "title_en": null,
-          "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "title_original": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32885",
+          "url": "https://www.aibase.com/news/32908",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T15:39:43.953767Z",
+          "published_at": "2026-12-15T13:18:44.468581Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9037,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -917,17 +829,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T15:39:43.953767Z",
-      "latest_at": "2026-12-14T15:39:43.953767Z",
+      "earliest_at": "2026-12-15T13:18:44.468581Z",
+      "latest_at": "2026-12-15T13:18:44.468581Z",
       "primary_item": {
-        "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-        "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-        "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+        "id": "fa0ed559dec4156ab32fcfe4ee96d5c4e56583c3",
+        "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+        "title_zh": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
         "title_en": null,
-        "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+        "title_original": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32885",
+        "url": "https://www.aibase.com/news/32908",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -935,117 +847,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     },
     {
-      "story_id": "story_d97581ab6fb3",
-      "title": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件 / At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "primary_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "62a24274a19a59b6e443880c17d053146c69123f",
-          "title": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件 / At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_zh": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件",
-          "title_en": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_original": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "62a24274a19a59b6e443880c17d053146c69123f",
-          "title": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件 / At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_zh": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件",
-          "title_en": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_original": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8097,
-      "importance": 0.8097,
-      "importance_score": 0.8097,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7207,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T00:00:00Z",
-      "latest_at": "2026-12-14T00:00:00Z",
-      "primary_item": {
-        "id": "62a24274a19a59b6e443880c17d053146c69123f",
-        "title": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件 / At CodeRabbit, a designer turns ideas into software with Codex",
-        "title_zh": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件",
-        "title_en": "At CodeRabbit, a designer turns ideas into software with Codex",
-        "title_original": "At CodeRabbit, a designer turns ideas into software with Codex",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
-      }
-    },
-    {
-      "story_id": "story_03af7810b76d",
-      "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-      "url": "https://www.aibase.com/news/32883",
-      "primary_url": "https://www.aibase.com/news/32883",
+      "story_id": "story_227bb4ab7cb2",
+      "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
+      "url": "https://www.aibase.com/news/32909",
+      "primary_url": "https://www.aibase.com/news/32909",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
-          "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-          "title_zh": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "id": "b960a5b0efc8e30e7bf90d7fe8c60d54811e0064",
+          "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
+          "title_zh": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
           "title_en": null,
-          "title_original": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "title_original": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32883",
+          "url": "https://www.aibase.com/news/32909",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T15:39:43.953767Z",
+          "published_at": "2026-12-15T13:18:44.468581Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1056,33 +881,33 @@
       ],
       "items": [
         {
-          "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
-          "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-          "title_zh": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "id": "b960a5b0efc8e30e7bf90d7fe8c60d54811e0064",
+          "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
+          "title_zh": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
           "title_en": null,
-          "title_original": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "title_original": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32883",
+          "url": "https://www.aibase.com/news/32909",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T15:39:43.953767Z",
+          "published_at": "2026-12-15T13:18:44.468581Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9037,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1090,17 +915,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T15:39:43.953767Z",
-      "latest_at": "2026-12-14T15:39:43.953767Z",
+      "earliest_at": "2026-12-15T13:18:44.468581Z",
+      "latest_at": "2026-12-15T13:18:44.468581Z",
       "primary_item": {
-        "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
-        "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-        "title_zh": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+        "id": "b960a5b0efc8e30e7bf90d7fe8c60d54811e0064",
+        "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
+        "title_zh": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
         "title_en": null,
-        "title_original": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+        "title_original": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32883",
+        "url": "https://www.aibase.com/news/32909",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1108,30 +933,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     },
     {
-      "story_id": "story_223fe231049e",
-      "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-      "url": "https://www.aibase.com/news/32882",
-      "primary_url": "https://www.aibase.com/news/32882",
+      "story_id": "story_bd53d76c2c62",
+      "title": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
+      "url": "https://www.aibase.com/news/32910",
+      "primary_url": "https://www.aibase.com/news/32910",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
-          "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-          "title_zh": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "id": "f264a69fdfaa209774f8864eb1e06858400422d6",
+          "title": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
+          "title_zh": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
           "title_en": null,
-          "title_original": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "title_original": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32882",
+          "url": "https://www.aibase.com/news/32910",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T15:39:43.953767Z",
+          "published_at": "2026-12-15T13:18:44.468581Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1142,33 +967,33 @@
       ],
       "items": [
         {
-          "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
-          "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-          "title_zh": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "id": "f264a69fdfaa209774f8864eb1e06858400422d6",
+          "title": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
+          "title_zh": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
           "title_en": null,
-          "title_original": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "title_original": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32882",
+          "url": "https://www.aibase.com/news/32910",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T15:39:43.953767Z",
+          "published_at": "2026-12-15T13:18:44.468581Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9037,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1176,17 +1001,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T15:39:43.953767Z",
-      "latest_at": "2026-12-14T15:39:43.953767Z",
+      "earliest_at": "2026-12-15T13:18:44.468581Z",
+      "latest_at": "2026-12-15T13:18:44.468581Z",
       "primary_item": {
-        "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
-        "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-        "title_zh": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+        "id": "f264a69fdfaa209774f8864eb1e06858400422d6",
+        "title": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
+        "title_zh": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
         "title_en": null,
-        "title_original": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+        "title_original": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32882",
+        "url": "https://www.aibase.com/news/32910",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1194,30 +1019,148 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     },
     {
-      "story_id": "story_ac3dfe6657f3",
-      "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-      "url": "https://www.aibase.com/news/32881",
-      "primary_url": "https://www.aibase.com/news/32881",
+      "story_id": "story_92a8c55fd036",
+      "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足” / Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+      "primary_url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+      "source": "TechCrunch AI",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "7be976ebe898f8a6d9bdcd77f47b0105bba4c4d1",
+          "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足” / Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+          "title_zh": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足”",
+          "title_en": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+          "title_original": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-15T00:46:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "8ab9bbf1b4384f018df6bea62db27b0aa26ce5fc",
+          "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设“资金充足” / Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "title_zh": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设“资金充足”",
+          "title_en": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "title_original": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "source": "TechCrunch",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-15T00:46:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "TechCrunch",
+        "TechCrunch AI"
+      ],
+      "items": [
+        {
+          "id": "7be976ebe898f8a6d9bdcd77f47b0105bba4c4d1",
+          "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足” / Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+          "title_zh": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足”",
+          "title_en": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+          "title_original": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-15T00:46:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "8ab9bbf1b4384f018df6bea62db27b0aa26ce5fc",
+          "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设“资金充足” / Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "title_zh": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设“资金充足”",
+          "title_en": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "title_original": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "source": "TechCrunch",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-15T00:46:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.619,
+      "importance": 0.619,
+      "importance_score": 0.619,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5472,
+        "source_tier": 0.58,
+        "ai_relevance": 0.76,
+        "recency": 0.8345,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-15T00:46:47Z",
+      "latest_at": "2026-12-15T00:46:47Z",
+      "primary_item": {
+        "id": "7be976ebe898f8a6d9bdcd77f47b0105bba4c4d1",
+        "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足” / Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+        "title_zh": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足”",
+        "title_en": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+        "title_original": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+        "source": "TechCrunch AI",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T13:22:39.075865Z"
+      }
+    },
+    {
+      "story_id": "story_db6f135be185",
+      "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+      "url": "https://www.aibase.com/news/32905",
+      "primary_url": "https://www.aibase.com/news/32905",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
-          "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-          "title_zh": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "id": "6fb9453bfbe76048bedea844e1c70a639222a467",
+          "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+          "title_zh": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
           "title_en": null,
-          "title_original": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "title_original": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32881",
+          "url": "https://www.aibase.com/news/32905",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T15:14:43.953767Z",
+          "published_at": "2026-12-15T13:18:44.468581Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1228,50 +1171,51 @@
       ],
       "items": [
         {
-          "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
-          "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-          "title_zh": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "id": "6fb9453bfbe76048bedea844e1c70a639222a467",
+          "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+          "title_zh": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
           "title_en": null,
-          "title_original": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "title_original": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32881",
+          "url": "https://www.aibase.com/news/32905",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T15:14:43.953767Z",
+          "published_at": "2026-12-15T13:18:44.468581Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7493,
-      "importance": 0.7493,
-      "importance_score": 0.7493,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8982,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-14T15:14:43.953767Z",
-      "latest_at": "2026-12-14T15:14:43.953767Z",
+      "earliest_at": "2026-12-15T13:18:44.468581Z",
+      "latest_at": "2026-12-15T13:18:44.468581Z",
       "primary_item": {
-        "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
-        "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-        "title_zh": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+        "id": "6fb9453bfbe76048bedea844e1c70a639222a467",
+        "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+        "title_zh": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
         "title_en": null,
-        "title_original": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+        "title_original": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32881",
+        "url": "https://www.aibase.com/news/32905",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1279,149 +1223,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     },
     {
-      "story_id": "story_6d448c360169",
-      "title": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-      "url": "https://www.producthunt.com/products/reply-io",
-      "primary_url": "https://www.producthunt.com/products/reply-io",
+      "story_id": "story_d5192fc8247b",
+      "title": "ChatGPT 中的 Skydive — 说话或打字，ChatGPT 即可运行您的 Mac，速度提高 10 倍 / Skydive in ChatGPT — Speak or type and ChatGPT runs your Mac, 10x faster",
+      "url": "https://www.producthunt.com/products/openai",
+      "primary_url": "https://www.producthunt.com/products/openai",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "f9262761b69d546ac35969af26a69796aac3735e",
-          "title": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-          "title_zh": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队",
-          "title_en": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-          "title_original": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-          "summary": "A GTM team of nine specialists inside your AI agent",
+          "id": "98fb6d0d6fa9bb386f53ebe1cc48306c89e98e3e",
+          "title": "ChatGPT 中的 Skydive — 说话或打字，ChatGPT 即可运行您的 Mac，速度提高 10 倍 / Skydive in ChatGPT — Speak or type and ChatGPT runs your Mac, 10x faster",
+          "title_zh": "ChatGPT 中的 Skydive — 说话或打字，ChatGPT 即可运行您的 Mac，速度提高 10 倍",
+          "title_en": "Skydive in ChatGPT — Speak or type and ChatGPT runs your Mac, 10x faster",
+          "title_original": "Skydive in ChatGPT — Speak or type and ChatGPT runs your Mac, 10x faster",
+          "summary": "Speak or type and ChatGPT runs your Mac, 10x faster",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/reply-io",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-03T09:41:19Z",
-          "updated_at": "2026-12-14T22:21:42Z",
+          "published_at": "2026-12-14T20:31:35Z",
+          "updated_at": "2026-12-15T13:21:43Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "8caa02a89f942ac3314beb9758d51b1660e53bd9",
-          "title": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
-          "title_zh": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队",
-          "title_en": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
-          "title_original": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
-          "summary": "A GTM team of nine specialists inside your AI agent",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/reply-io",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-03T09:41:19Z",
-          "updated_at": "2026-12-14T15:41:58Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "b230e7f004a36931bbe8ceda586295a71daa9362",
-          "title": "Jason AI GTM Harness",
+          "id": "dc2ee2cbb66761f2fc796a0fc2e044a6e31144c1",
+          "title": "Skydive in ChatGPT",
           "title_zh": null,
-          "title_en": "Jason AI GTM Harness",
-          "title_original": "Jason AI GTM Harness",
+          "title_en": "Skydive in ChatGPT",
+          "title_original": "Skydive in ChatGPT",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/reply-io",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-14T15:24:09.096000Z",
+          "published_at": "2026-12-15T13:09:48.965000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
         "Product Hunt",
         "producthunt"
       ],
       "items": [
         {
-          "id": "f9262761b69d546ac35969af26a69796aac3735e",
-          "title": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-          "title_zh": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队",
-          "title_en": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-          "title_original": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-          "summary": "A GTM team of nine specialists inside your AI agent",
+          "id": "98fb6d0d6fa9bb386f53ebe1cc48306c89e98e3e",
+          "title": "ChatGPT 中的 Skydive — 说话或打字，ChatGPT 即可运行您的 Mac，速度提高 10 倍 / Skydive in ChatGPT — Speak or type and ChatGPT runs your Mac, 10x faster",
+          "title_zh": "ChatGPT 中的 Skydive — 说话或打字，ChatGPT 即可运行您的 Mac，速度提高 10 倍",
+          "title_en": "Skydive in ChatGPT — Speak or type and ChatGPT runs your Mac, 10x faster",
+          "title_original": "Skydive in ChatGPT — Speak or type and ChatGPT runs your Mac, 10x faster",
+          "summary": "Speak or type and ChatGPT runs your Mac, 10x faster",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/reply-io",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-03T09:41:19Z",
-          "updated_at": "2026-12-14T22:21:42Z",
+          "published_at": "2026-12-14T20:31:35Z",
+          "updated_at": "2026-12-15T13:21:43Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "8caa02a89f942ac3314beb9758d51b1660e53bd9",
-          "title": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队 / Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
-          "title_zh": "Jason AI GTM Harness — AI 代理内部由九位专家组成的 GTM 团队",
-          "title_en": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
-          "title_original": "Jason AI GTM Harness — A GTM team of nine specialists inside your AI agent",
-          "summary": "A GTM team of nine specialists inside your AI agent",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/reply-io",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-03T09:41:19Z",
-          "updated_at": "2026-12-14T15:41:58Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "b230e7f004a36931bbe8ceda586295a71daa9362",
-          "title": "Jason AI GTM Harness",
+          "id": "dc2ee2cbb66761f2fc796a0fc2e044a6e31144c1",
+          "title": "Skydive in ChatGPT",
           "title_zh": null,
-          "title_en": "Jason AI GTM Harness",
-          "title_original": "Jason AI GTM Harness",
+          "title_en": "Skydive in ChatGPT",
+          "title_original": "Skydive in ChatGPT",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/reply-io",
+          "url": "https://www.producthunt.com/products/openai",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-14T15:24:09.096000Z",
+          "published_at": "2026-12-15T13:09:48.965000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.6184,
-      "importance": 0.6184,
-      "importance_score": 0.6184,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9954,
-        "story_heat": 0.5
+        "recency": 1.0,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-14T15:24:09.096000Z",
-      "latest_at": "2026-12-14T22:21:42Z",
+      "earliest_at": "2026-12-15T13:09:48.965000Z",
+      "latest_at": "2026-12-15T13:21:43Z",
       "primary_item": {
-        "id": "f9262761b69d546ac35969af26a69796aac3735e",
-        "title": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队 / Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-        "title_zh": "Jason AI 2.0 — AI 代理内部由九名专家组成的 GTM 团队",
-        "title_en": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-        "title_original": "Jason AI 2.0 — A GTM team of nine specialists inside your AI agent",
-        "summary": "A GTM team of nine specialists inside your AI agent",
+        "id": "98fb6d0d6fa9bb386f53ebe1cc48306c89e98e3e",
+        "title": "ChatGPT 中的 Skydive — 说话或打字，ChatGPT 即可运行您的 Mac，速度提高 10 倍 / Skydive in ChatGPT — Speak or type and ChatGPT runs your Mac, 10x faster",
+        "title_zh": "ChatGPT 中的 Skydive — 说话或打字，ChatGPT 即可运行您的 Mac，速度提高 10 倍",
+        "title_en": "Skydive in ChatGPT — Speak or type and ChatGPT runs your Mac, 10x faster",
+        "title_original": "Skydive in ChatGPT — Speak or type and ChatGPT runs your Mac, 10x faster",
+        "summary": "Speak or type and ChatGPT runs your Mac, 10x faster",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/reply-io",
+        "url": "https://www.producthunt.com/products/openai",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -1429,7 +1341,211 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
+      }
+    },
+    {
+      "story_id": "story_543677534748",
+      "title": "openai/plugins — OpenAI Plugins",
+      "url": "https://github.com/openai/plugins",
+      "primary_url": "https://github.com/openai/plugins",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "ece2b703a7be35f7923b1386bb802d87d4568c15",
+          "title": "openai/plugins — OpenAI Plugins",
+          "title_zh": null,
+          "title_en": "openai/plugins — OpenAI Plugins",
+          "title_original": "openai/plugins — OpenAI Plugins",
+          "summary": "OpenAI Plugins",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/plugins",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "5c8c9c242defeba8e85fb442d350aa8117ab9b08",
+          "title": "openai /      plugins",
+          "title_zh": null,
+          "title_en": "openai /      plugins",
+          "title_original": "openai /      plugins",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/plugins",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-15T13:11:02.571000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "ece2b703a7be35f7923b1386bb802d87d4568c15",
+          "title": "openai/plugins — OpenAI Plugins",
+          "title_zh": null,
+          "title_en": "openai/plugins — OpenAI Plugins",
+          "title_original": "openai/plugins — OpenAI Plugins",
+          "summary": "OpenAI Plugins",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/plugins",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "5c8c9c242defeba8e85fb442d350aa8117ab9b08",
+          "title": "openai /      plugins",
+          "title_zh": null,
+          "title_en": "openai /      plugins",
+          "title_original": "openai /      plugins",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/plugins",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-15T13:11:02.571000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-15T13:11:02.571000Z",
+      "latest_at": "2026-12-15T13:18:44.468581Z",
+      "primary_item": {
+        "id": "ece2b703a7be35f7923b1386bb802d87d4568c15",
+        "title": "openai/plugins — OpenAI Plugins",
+        "title_zh": null,
+        "title_en": "openai/plugins — OpenAI Plugins",
+        "title_original": "openai/plugins — OpenAI Plugins",
+        "summary": "OpenAI Plugins",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/openai/plugins",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T13:22:39.075865Z"
+      }
+    },
+    {
+      "story_id": "story_3ccc49e941e6",
+      "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+      "url": "https://www.aibase.com/news/32912",
+      "primary_url": "https://www.aibase.com/news/32912",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "1d262b0f7dd2ef78c037b1786eba561c6684f962",
+          "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+          "title_zh": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+          "title_en": null,
+          "title_original": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32912",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T13:18:44.468581Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "1d262b0f7dd2ef78c037b1786eba561c6684f962",
+          "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+          "title_zh": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+          "title_en": null,
+          "title_original": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32912",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T13:18:44.468581Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T13:18:44.468581Z",
+      "latest_at": "2026-12-15T13:18:44.468581Z",
+      "primary_item": {
+        "id": "1d262b0f7dd2ef78c037b1786eba561c6684f962",
+        "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+        "title_zh": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+        "title_en": null,
+        "title_original": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32912",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     },
     {
@@ -1513,15 +1629,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5976,
-      "importance": 0.5976,
-      "importance_score": 0.5976,
+      "score": 0.5668,
+      "importance": 0.5668,
+      "importance_score": 0.5668,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.4896,
         "source_tier": 0.58,
         "ai_relevance": 0.68,
-        "recency": 0.9009,
+        "recency": 0.7293,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1546,30 +1662,299 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     },
     {
-      "story_id": "story_e39f8a143170",
-      "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-      "url": "https://www.aibase.com/news/32871",
-      "primary_url": "https://www.aibase.com/news/32871",
+      "story_id": "story_0c020b14d07a",
+      "title": "Claude 小部件 — 向 Claude 询问您手机上的自定义主屏幕小部件 / Claude Widgets — Ask Claude for a custom Home Screen widget on your phone",
+      "url": "https://www.producthunt.com/products/claude",
+      "primary_url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "0b463c63886b75c35be08b9202244710ed4d4628",
+          "title": "Claude 小部件 — 向 Claude 询问您手机上的自定义主屏幕小部件 / Claude Widgets — Ask Claude for a custom Home Screen widget on your phone",
+          "title_zh": "Claude 小部件 — 向 Claude 询问您手机上的自定义主屏幕小部件",
+          "title_en": "Claude Widgets — Ask Claude for a custom Home Screen widget on your phone",
+          "title_original": "Claude Widgets — Ask Claude for a custom Home Screen widget on your phone",
+          "summary": "Ask Claude for a custom Home Screen widget on your phone",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-15T01:25:40Z",
+          "updated_at": "2026-12-15T13:14:46Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "4d2388cdde54af460b2dccd142ff783970c53c21",
+          "title": "Claude Widgets",
+          "title_zh": null,
+          "title_en": "Claude Widgets",
+          "title_original": "Claude Widgets",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-15T13:09:48.965000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "0b463c63886b75c35be08b9202244710ed4d4628",
+          "title": "Claude 小部件 — 向 Claude 询问您手机上的自定义主屏幕小部件 / Claude Widgets — Ask Claude for a custom Home Screen widget on your phone",
+          "title_zh": "Claude 小部件 — 向 Claude 询问您手机上的自定义主屏幕小部件",
+          "title_en": "Claude Widgets — Ask Claude for a custom Home Screen widget on your phone",
+          "title_original": "Claude Widgets — Ask Claude for a custom Home Screen widget on your phone",
+          "summary": "Ask Claude for a custom Home Screen widget on your phone",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-15T01:25:40Z",
+          "updated_at": "2026-12-15T13:14:46Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "4d2388cdde54af460b2dccd142ff783970c53c21",
+          "title": "Claude Widgets",
+          "title_zh": null,
+          "title_en": "Claude Widgets",
+          "title_original": "Claude Widgets",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-15T13:09:48.965000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.594,
+      "importance": 0.594,
+      "importance_score": 0.594,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.999,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-15T13:09:48.965000Z",
+      "latest_at": "2026-12-15T13:14:46Z",
+      "primary_item": {
+        "id": "0b463c63886b75c35be08b9202244710ed4d4628",
+        "title": "Claude 小部件 — 向 Claude 询问您手机上的自定义主屏幕小部件 / Claude Widgets — Ask Claude for a custom Home Screen widget on your phone",
+        "title_zh": "Claude 小部件 — 向 Claude 询问您手机上的自定义主屏幕小部件",
+        "title_en": "Claude Widgets — Ask Claude for a custom Home Screen widget on your phone",
+        "title_original": "Claude Widgets — Ask Claude for a custom Home Screen widget on your phone",
+        "summary": "Ask Claude for a custom Home Screen widget on your phone",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/claude",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T13:22:39.075865Z"
+      }
+    },
+    {
+      "story_id": "story_8e218e51b74d",
+      "title": "对 Alpöge–Anonymous–Claude Lean 证明的验证",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "primary_url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "source": "math.mit.edu",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "00f683bed7a104410ddfb5d6867ed9388e170f4f",
+          "title": "对 Alpöge–Anonymous–Claude Lean 证明的验证",
+          "title_zh": "对 Alpöge–Anonymous–Claude Lean 证明的验证",
+          "title_en": null,
+          "title_original": "对 Alpöge–Anonymous–Claude Lean 证明的验证",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+          "source": "math.mit.edu",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-15T08:37:37.381000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "569bd71e855591a70c3de10e651c1209403c0ad5",
+          "title": "对 Alpöge–Anonymous–Claude Lean 证明的验证 / Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "title_zh": "对 Alpöge–Anonymous–Claude Lean 证明的验证",
+          "title_en": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "title_original": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-15T00:05:28Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "9d59cb7f5801e64cc2548d89f4bcbd422c13dde0",
+          "title": "Alpöge-Anonymous-Claude Lean 证明的验证 / Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "title_zh": "Alpöge-Anonymous-Claude Lean 证明的验证",
+          "title_en": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "title_original": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50899093",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-15T00:05:28Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "math.mit.edu"
+      ],
+      "items": [
+        {
+          "id": "00f683bed7a104410ddfb5d6867ed9388e170f4f",
+          "title": "对 Alpöge–Anonymous–Claude Lean 证明的验证",
+          "title_zh": "对 Alpöge–Anonymous–Claude Lean 证明的验证",
+          "title_en": null,
+          "title_original": "对 Alpöge–Anonymous–Claude Lean 证明的验证",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+          "source": "math.mit.edu",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-15T08:37:37.381000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "569bd71e855591a70c3de10e651c1209403c0ad5",
+          "title": "对 Alpöge–Anonymous–Claude Lean 证明的验证 / Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "title_zh": "对 Alpöge–Anonymous–Claude Lean 证明的验证",
+          "title_en": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "title_original": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-15T00:05:28Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "9d59cb7f5801e64cc2548d89f4bcbd422c13dde0",
+          "title": "Alpöge-Anonymous-Claude Lean 证明的验证 / Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "title_zh": "Alpöge-Anonymous-Claude Lean 证明的验证",
+          "title_en": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "title_original": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50899093",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-15T00:05:28Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.559,
+      "importance": 0.559,
+      "importance_score": 0.559,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9346,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-15T00:05:28Z",
+      "latest_at": "2026-12-15T08:37:37.381000Z",
+      "primary_item": {
+        "id": "00f683bed7a104410ddfb5d6867ed9388e170f4f",
+        "title": "对 Alpöge–Anonymous–Claude Lean 证明的验证",
+        "title_zh": "对 Alpöge–Anonymous–Claude Lean 证明的验证",
+        "title_en": null,
+        "title_original": "对 Alpöge–Anonymous–Claude Lean 证明的验证",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+        "source": "math.mit.edu",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T13:22:39.075865Z"
+      }
+    },
+    {
+      "story_id": "story_794c7b062cde",
+      "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+      "url": "https://www.aibase.com/news/32904",
+      "primary_url": "https://www.aibase.com/news/32904",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
-          "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "title_zh": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
+          "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
+          "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
           "title_en": null,
-          "title_original": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
+          "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32871",
+          "url": "https://www.aibase.com/news/32904",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T07:03:19.792350Z",
+          "published_at": "2026-12-15T12:18:44.468581Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1580,50 +1965,51 @@
       ],
       "items": [
         {
-          "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
-          "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-          "title_zh": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
+          "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
+          "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
           "title_en": null,
-          "title_original": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
+          "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32871",
+          "url": "https://www.aibase.com/news/32904",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T07:03:19.792350Z",
+          "published_at": "2026-12-15T12:18:44.468581Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7312,
-      "importance": 0.7312,
-      "importance_score": 0.7312,
+      "score": 0.765,
+      "importance": 0.765,
+      "importance_score": 0.765,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.798,
+        "recency": 0.9857,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-14T07:03:19.792350Z",
-      "latest_at": "2026-12-14T07:03:19.792350Z",
+      "earliest_at": "2026-12-15T12:18:44.468581Z",
+      "latest_at": "2026-12-15T12:18:44.468581Z",
       "primary_item": {
-        "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
-        "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-        "title_zh": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
+        "id": "0b9d82704bc30ca1d48289b6b404f7b9afd752bb",
+        "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+        "title_zh": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
         "title_en": null,
-        "title_original": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
+        "title_original": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32871",
+        "url": "https://www.aibase.com/news/32904",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1631,460 +2017,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
-      }
-    },
-    {
-      "story_id": "story_dd563f2facc5",
-      "title": "openai/openai-cookbook — 使用 OpenAI API 的示例和指南 / openai/openai-cookbook — Examples and guides for using the OpenAI API",
-      "url": "https://github.com/openai/openai-cookbook",
-      "primary_url": "https://github.com/openai/openai-cookbook",
-      "source": "GitHub Trending",
-      "source_name": "GitHub Trending",
-      "sources": [
-        {
-          "id": "70bba51297d478930251d6743811fb50a92ab827",
-          "title": "openai/openai-cookbook — 使用 OpenAI API 的示例和指南 / openai/openai-cookbook — Examples and guides for using the OpenAI API",
-          "title_zh": "openai/openai-cookbook — 使用 OpenAI API 的示例和指南",
-          "title_en": "openai/openai-cookbook — Examples and guides for using the OpenAI API",
-          "title_original": "openai/openai-cookbook — Examples and guides for using the OpenAI API",
-          "summary": "Examples and guides for using the OpenAI API",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/openai-cookbook",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "72a87682ed8d7d4ad6fd4ea3c6cfd198c0e6dbbb",
-          "title": "openai /      openai-cookbook",
-          "title_zh": null,
-          "title_en": "openai /      openai-cookbook",
-          "title_original": "openai /      openai-cookbook",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/openai-cookbook",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-14T15:43:20.773000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub Trending",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "70bba51297d478930251d6743811fb50a92ab827",
-          "title": "openai/openai-cookbook — 使用 OpenAI API 的示例和指南 / openai/openai-cookbook — Examples and guides for using the OpenAI API",
-          "title_zh": "openai/openai-cookbook — 使用 OpenAI API 的示例和指南",
-          "title_en": "openai/openai-cookbook — Examples and guides for using the OpenAI API",
-          "title_original": "openai/openai-cookbook — Examples and guides for using the OpenAI API",
-          "summary": "Examples and guides for using the OpenAI API",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/openai-cookbook",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "72a87682ed8d7d4ad6fd4ea3c6cfd198c0e6dbbb",
-          "title": "openai /      openai-cookbook",
-          "title_zh": null,
-          "title_en": "openai /      openai-cookbook",
-          "title_original": "openai /      openai-cookbook",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/openai-cookbook",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-14T15:43:20.773000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5769,
-      "importance": 0.5769,
-      "importance_score": 0.5769,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9037,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-14T15:39:43.953767Z",
-      "latest_at": "2026-12-14T15:43:20.773000Z",
-      "primary_item": {
-        "id": "70bba51297d478930251d6743811fb50a92ab827",
-        "title": "openai/openai-cookbook — 使用 OpenAI API 的示例和指南 / openai/openai-cookbook — Examples and guides for using the OpenAI API",
-        "title_zh": "openai/openai-cookbook — 使用 OpenAI API 的示例和指南",
-        "title_en": "openai/openai-cookbook — Examples and guides for using the OpenAI API",
-        "title_original": "openai/openai-cookbook — Examples and guides for using the OpenAI API",
-        "summary": "Examples and guides for using the OpenAI API",
-        "recommend_reason_zh": null,
-        "url": "https://github.com/openai/openai-cookbook",
-        "source": "GitHub Trending",
-        "source_name": "GitHub Trending"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
-      }
-    },
-    {
-      "story_id": "story_852567fdc03d",
-      "title": "使用一小时后，DeepSeek v4.1 Flash 1214",
-      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "primary_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "source": "openrouter.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "00f99afd5609bc05bd6ad423fbde9f1f4b3bcc32",
-          "title": "使用一小时后，DeepSeek v4.1 Flash 1214",
-          "title_zh": "使用一小时后，DeepSeek v4.1 Flash 1214",
-          "title_en": null,
-          "title_original": "使用一小时后，DeepSeek v4.1 Flash 1214",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-          "source": "openrouter.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T19:02:48.175000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "fa25be416380a00e002b42fe4a996d60cb811524",
-          "title": "使用一小时后，DeepSeek v4.1 Flash 1214 / DeepSeek v4.1 Flash 1214 after an hour of use",
-          "title_zh": "使用一小时后，DeepSeek v4.1 Flash 1214",
-          "title_en": "DeepSeek v4.1 Flash 1214 after an hour of use",
-          "title_original": "DeepSeek v4.1 Flash 1214 after an hour of use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-14T13:59:18Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "56f8cfc0a1c6c874cad2472d036b3e3995826657",
-          "title": "DeepSeek v4.1 使用一小时后 Flash 1214 / DeepSeek v4.1 Flash 1214 after an hour of use",
-          "title_zh": "DeepSeek v4.1 使用一小时后 Flash 1214",
-          "title_en": "DeepSeek v4.1 Flash 1214 after an hour of use",
-          "title_original": "DeepSeek v4.1 Flash 1214 after an hour of use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50890044",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-14T13:59:18Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "openrouter.ai"
-      ],
-      "items": [
-        {
-          "id": "00f99afd5609bc05bd6ad423fbde9f1f4b3bcc32",
-          "title": "使用一小时后，DeepSeek v4.1 Flash 1214",
-          "title_zh": "使用一小时后，DeepSeek v4.1 Flash 1214",
-          "title_en": null,
-          "title_original": "使用一小时后，DeepSeek v4.1 Flash 1214",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-          "source": "openrouter.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T19:02:48.175000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "fa25be416380a00e002b42fe4a996d60cb811524",
-          "title": "使用一小时后，DeepSeek v4.1 Flash 1214 / DeepSeek v4.1 Flash 1214 after an hour of use",
-          "title_zh": "使用一小时后，DeepSeek v4.1 Flash 1214",
-          "title_en": "DeepSeek v4.1 Flash 1214 after an hour of use",
-          "title_original": "DeepSeek v4.1 Flash 1214 after an hour of use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-14T13:59:18Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "56f8cfc0a1c6c874cad2472d036b3e3995826657",
-          "title": "DeepSeek v4.1 使用一小时后 Flash 1214 / DeepSeek v4.1 Flash 1214 after an hour of use",
-          "title_zh": "DeepSeek v4.1 使用一小时后 Flash 1214",
-          "title_en": "DeepSeek v4.1 Flash 1214 after an hour of use",
-          "title_original": "DeepSeek v4.1 Flash 1214 after an hour of use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50890044",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-14T13:59:18Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5616,
-      "importance": 0.5616,
-      "importance_score": 0.5616,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9489,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-14T13:59:18Z",
-      "latest_at": "2026-12-14T19:02:48.175000Z",
-      "primary_item": {
-        "id": "00f99afd5609bc05bd6ad423fbde9f1f4b3bcc32",
-        "title": "使用一小时后，DeepSeek v4.1 Flash 1214",
-        "title_zh": "使用一小时后，DeepSeek v4.1 Flash 1214",
-        "title_en": null,
-        "title_original": "使用一小时后，DeepSeek v4.1 Flash 1214",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "source": "openrouter.ai",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
-      }
-    },
-    {
-      "story_id": "story_965f27edcb46",
-      "title": "年轻观众对 AI 制作的内容兴趣正在减退",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-      "primary_url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-      "source": "kidscreen.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "96e1cfd955927f602b19a8dff7dd491ce1dec7ad",
-          "title": "年轻观众对 AI 制作的内容兴趣正在减退",
-          "title_zh": "年轻观众对 AI 制作的内容兴趣正在减退",
-          "title_en": null,
-          "title_original": "年轻观众对 AI 制作的内容兴趣正在减退",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-          "source": "kidscreen.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T03:51:32.898000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "6f550fe080685d51733523a88241dcdd98a29273",
-          "title": "年轻观众对 AI 制作的内容兴趣正在减退 / Young viewers are losing interest in AI-made content",
-          "title_zh": "年轻观众对 AI 制作的内容兴趣正在减退",
-          "title_en": "Young viewers are losing interest in AI-made content",
-          "title_original": "Young viewers are losing interest in AI-made content",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-14T01:37:28Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "fd79d22a04cf2502ffb95813c0b4982dcd42525e",
-          "title": "年轻观众对人工智能制作的内容失去了兴趣 / Young viewers are losing interest in AI-made content",
-          "title_zh": "年轻观众对人工智能制作的内容失去了兴趣",
-          "title_en": "Young viewers are losing interest in AI-made content",
-          "title_original": "Young viewers are losing interest in AI-made content",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50883914",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-14T01:37:28Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0c1f285080899fb79940653d0e8be5a0ea94da23",
-          "title": "年轻观众对 AI 制作的内容兴趣正在减退 / Young viewers are rapidly losing interest in AI-made content",
-          "title_zh": "年轻观众对 AI 制作的内容兴趣正在减退",
-          "title_en": "Young viewers are rapidly losing interest in AI-made content",
-          "title_original": "Young viewers are rapidly losing interest in AI-made content",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-14T01:37:28Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews",
-        "kidscreen.com"
-      ],
-      "items": [
-        {
-          "id": "96e1cfd955927f602b19a8dff7dd491ce1dec7ad",
-          "title": "年轻观众对 AI 制作的内容兴趣正在减退",
-          "title_zh": "年轻观众对 AI 制作的内容兴趣正在减退",
-          "title_en": null,
-          "title_original": "年轻观众对 AI 制作的内容兴趣正在减退",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-          "source": "kidscreen.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-14T03:51:32.898000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "6f550fe080685d51733523a88241dcdd98a29273",
-          "title": "年轻观众对 AI 制作的内容兴趣正在减退 / Young viewers are losing interest in AI-made content",
-          "title_zh": "年轻观众对 AI 制作的内容兴趣正在减退",
-          "title_en": "Young viewers are losing interest in AI-made content",
-          "title_original": "Young viewers are losing interest in AI-made content",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-14T01:37:28Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "fd79d22a04cf2502ffb95813c0b4982dcd42525e",
-          "title": "年轻观众对人工智能制作的内容失去了兴趣 / Young viewers are losing interest in AI-made content",
-          "title_zh": "年轻观众对人工智能制作的内容失去了兴趣",
-          "title_en": "Young viewers are losing interest in AI-made content",
-          "title_original": "Young viewers are losing interest in AI-made content",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50883914",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-14T01:37:28Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0c1f285080899fb79940653d0e8be5a0ea94da23",
-          "title": "年轻观众对 AI 制作的内容兴趣正在减退 / Young viewers are rapidly losing interest in AI-made content",
-          "title_zh": "年轻观众对 AI 制作的内容兴趣正在减退",
-          "title_en": "Young viewers are rapidly losing interest in AI-made content",
-          "title_original": "Young viewers are rapidly losing interest in AI-made content",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-14T01:37:28Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.553,
-      "importance": 0.553,
-      "importance_score": 0.553,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.762,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-14T01:37:28Z",
-      "latest_at": "2026-12-14T03:51:32.898000Z",
-      "primary_item": {
-        "id": "96e1cfd955927f602b19a8dff7dd491ce1dec7ad",
-        "title": "年轻观众对 AI 制作的内容兴趣正在减退",
-        "title_zh": "年轻观众对 AI 制作的内容兴趣正在减退",
-        "title_en": null,
-        "title_original": "年轻观众对 AI 制作的内容兴趣正在减退",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-        "source": "kidscreen.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T22:44:44.296366Z"
+        "scored_at": "2026-12-15T13:22:39.075865Z"
       }
     }
   ]

@@ -1,16 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T22:40:41.008089Z",
+  "generated_at": "2026-12-15T13:18:44.468581Z",
   "ok": true,
-  "active_count": 0,
+  "active_count": 2,
   "providers": [
     {
       "id": "openai",
       "name": "OpenAI",
       "status_url": "https://status.openai.com/",
       "ok": true,
-      "active_count": 0
+      "active_count": 2
     }
   ],
-  "incidents": []
+  "incidents": [
+    {
+      "id": "01M9WHGEF3X6GW7EP189WBZ7A3",
+      "provider": "OpenAI",
+      "title": "Elevated errors with Responses API background mode",
+      "title_zh": "Elevated errors with Responses API background mode",
+      "status": "monitoring",
+      "impact": "minor",
+      "started_at": "2026-12-15T09:46:00Z",
+      "updated_at": "2026-12-15T10:52:01Z",
+      "message": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+      "affected_components": [],
+      "url": "https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3"
+    },
+    {
+      "id": "01M9VE1PE09RNXST33PT0ZTXPT",
+      "provider": "OpenAI",
+      "title": "Delays opening and sharing files in ChatGPT",
+      "title_zh": "Delays opening and sharing files in ChatGPT",
+      "status": "monitoring",
+      "impact": "minor",
+      "started_at": "2026-12-14T23:26:17Z",
+      "updated_at": "2026-12-15T01:35:11Z",
+      "message": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+      "affected_components": [],
+      "url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT"
+    }
+  ]
 }
