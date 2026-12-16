@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:07:11.815444Z",
+  "generated_at": "2026-12-16T10:16:36.398163Z",
   "date": "2026-12-16",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-16T08:03:29.139928Z"
+      "observed_at": "2026-12-16T10:13:03.699892Z"
     },
     {
-      "id": "project_d3b53d150278",
-      "project_name": "Loosn",
-      "url": "https://www.producthunt.com/products/loosn",
-      "summary": "13-minute AI physical therapy, backed by licensed PTs",
+      "id": "project_6fb0cb685d0e",
+      "project_name": "Gleap 2",
+      "url": "https://www.producthunt.com/products/gleap",
+      "summary": "AI agents that turn user support tickets into merged code",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「13-minute AI physical therapy, backed by licensed PTs」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"13-minute AI physical therapy, backed by licensed PTs\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-14T15:34:57Z",
-      "updated_at": "2026-12-16T08:06:16Z",
+      "recommend_reason_zh": "体验它主打的「AI agents that turn user support tickets into merged code」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"AI agents that turn user support tickets into merged code\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-09T09:57:00Z",
+      "updated_at": "2026-12-16T10:15:38Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-16T08:07:01.086302Z"
+      "observed_at": "2026-12-16T10:16:27.401005Z"
     },
     {
       "id": "project_8898dc1fb352",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-16T08:03:29.139928Z"
+      "observed_at": "2026-12-16T10:13:03.699892Z"
     },
     {
-      "id": "project_6581d3676ba1",
-      "project_name": "Freesolo Gym",
-      "url": "https://www.producthunt.com/products/freesolo-gym",
-      "summary": "Turn your AI product into a model you own",
+      "id": "project_d3b53d150278",
+      "project_name": "Loosn",
+      "url": "https://www.producthunt.com/products/loosn",
+      "summary": "13-minute AI physical therapy, backed by licensed PTs",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Turn your AI product into a model you own」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Turn your AI product into a model you own\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-12T10:53:46Z",
-      "updated_at": "2026-12-16T08:06:16Z",
+      "recommend_reason_zh": "体验它主打的「13-minute AI physical therapy, backed by licensed PTs」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"13-minute AI physical therapy, backed by licensed PTs\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-14T15:34:57Z",
+      "updated_at": "2026-12-16T10:13:50Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-16T08:07:01.086302Z"
+      "observed_at": "2026-12-16T10:16:27.401005Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 11,
-      "duration_ms": 1478,
+      "duration_ms": 225,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 183,
+      "duration_ms": 71,
       "error": null
     }
   ]
