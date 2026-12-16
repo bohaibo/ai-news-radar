@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:18:13.303624Z",
+  "generated_at": "2026-12-16T23:26:22.122776Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -85,15 +85,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8662,
-      "importance": 0.8662,
-      "importance_score": 0.8662,
+      "score": 0.8587,
+      "importance": 0.8587,
+      "importance_score": 0.8587,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9397,
+        "recency": 0.8981,
         "story_heat": 0.25
       },
       "category": "official",
@@ -121,94 +121,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
-      }
-    },
-    {
-      "story_id": "story_09c1c8498662",
-      "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "primary_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
-          "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
-          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T20:03:38Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind"
-      ],
-      "items": [
-        {
-          "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
-          "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
-          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T20:03:38Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8514,
-      "importance": 0.8514,
-      "importance_score": 0.8514,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9965,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T20:03:38Z",
-      "latest_at": "2026-12-16T20:03:38Z",
-      "primary_item": {
-        "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
-        "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
-        "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-        "source": "Google DeepMind",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
@@ -260,15 +173,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8512,
-      "importance": 0.8512,
-      "importance_score": 0.8512,
+      "score": 0.8436,
+      "importance": 0.8436,
+      "importance_score": 0.8436,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9512,
+        "recency": 0.909,
         "story_heat": 0.0
       },
       "category": "official",
@@ -295,7 +208,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
+      }
+    },
+    {
+      "story_id": "story_09c1c8498662",
+      "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "primary_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
+          "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
+          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T20:03:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google DeepMind"
+      ],
+      "items": [
+        {
+          "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
+          "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
+          "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T20:03:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8434,
+      "importance": 0.8434,
+      "importance_score": 0.8434,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9524,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T20:03:38Z",
+      "latest_at": "2026-12-16T20:03:38Z",
+      "primary_item": {
+        "id": "306829a3e8b0944620225d7d3bdeb0579487087e",
+        "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "title_zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
+        "title_en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "title_original": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
@@ -347,15 +347,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8509,
-      "importance": 0.8509,
-      "importance_score": 0.8509,
+      "score": 0.8433,
+      "importance": 0.8433,
+      "importance_score": 0.8433,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.94,
-        "recency": 0.9607,
+        "recency": 0.9182,
         "story_heat": 0.0
       },
       "category": "official",
@@ -382,7 +382,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
@@ -434,15 +434,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8405,
-      "importance": 0.8405,
-      "importance_score": 0.8405,
+      "score": 0.8334,
+      "importance": 0.8334,
+      "importance_score": 0.8334,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8914,
+        "recency": 0.852,
         "story_heat": 0.0
       },
       "category": "official",
@@ -469,30 +469,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
-      "story_id": "story_9efdcf071d12",
-      "title": "通过 REST API 将代码扫描警报分配给代理自动修复 / Assign code scanning alerts to agentic autofix via REST API",
-      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
+      "story_id": "story_d68d3308efd3",
+      "title": "GitHub CLI：新登录的令牌默认过期 / GitHub CLI: Expiring tokens by default for new sign-ins",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "327c92e927c77b8d9941b12d57df17040cde2ca8",
-          "title": "通过 REST API 将代码扫描警报分配给代理自动修复 / Assign code scanning alerts to agentic autofix via REST API",
-          "title_zh": "通过 REST API 将代码扫描警报分配给代理自动修复",
-          "title_en": "Assign code scanning alerts to agentic autofix via REST API",
-          "title_original": "Assign code scanning alerts to agentic autofix via REST API",
+          "id": "2fa345e5c384967930deb0f26f4bf34652157389",
+          "title": "GitHub CLI：新登录的令牌默认过期 / GitHub CLI: Expiring tokens by default for new sign-ins",
+          "title_zh": "GitHub CLI：新登录的令牌默认过期",
+          "title_en": "GitHub CLI: Expiring tokens by default for new sign-ins",
+          "title_original": "GitHub CLI: Expiring tokens by default for new sign-ins",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
+          "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T19:42:21Z",
+          "published_at": "2026-12-16T21:58:26Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -503,33 +503,33 @@
       ],
       "items": [
         {
-          "id": "327c92e927c77b8d9941b12d57df17040cde2ca8",
-          "title": "通过 REST API 将代码扫描警报分配给代理自动修复 / Assign code scanning alerts to agentic autofix via REST API",
-          "title_zh": "通过 REST API 将代码扫描警报分配给代理自动修复",
-          "title_en": "Assign code scanning alerts to agentic autofix via REST API",
-          "title_original": "Assign code scanning alerts to agentic autofix via REST API",
+          "id": "2fa345e5c384967930deb0f26f4bf34652157389",
+          "title": "GitHub CLI：新登录的令牌默认过期 / GitHub CLI: Expiring tokens by default for new sign-ins",
+          "title_zh": "GitHub CLI：新登录的令牌默认过期",
+          "title_en": "GitHub CLI: Expiring tokens by default for new sign-ins",
+          "title_original": "GitHub CLI: Expiring tokens by default for new sign-ins",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
+          "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T19:42:21Z",
+          "published_at": "2026-12-16T21:58:26Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8425,
-      "importance": 0.8425,
-      "importance_score": 0.8425,
+      "score": 0.8402,
+      "importance": 0.8402,
+      "importance_score": 0.8402,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9914,
+        "recency": 0.9791,
         "story_heat": 0.0
       },
       "category": "official",
@@ -538,17 +538,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T19:42:21Z",
-      "latest_at": "2026-12-16T19:42:21Z",
+      "earliest_at": "2026-12-16T21:58:26Z",
+      "latest_at": "2026-12-16T21:58:26Z",
       "primary_item": {
-        "id": "327c92e927c77b8d9941b12d57df17040cde2ca8",
-        "title": "通过 REST API 将代码扫描警报分配给代理自动修复 / Assign code scanning alerts to agentic autofix via REST API",
-        "title_zh": "通过 REST API 将代码扫描警报分配给代理自动修复",
-        "title_en": "Assign code scanning alerts to agentic autofix via REST API",
-        "title_original": "Assign code scanning alerts to agentic autofix via REST API",
+        "id": "2fa345e5c384967930deb0f26f4bf34652157389",
+        "title": "GitHub CLI：新登录的令牌默认过期 / GitHub CLI: Expiring tokens by default for new sign-ins",
+        "title_zh": "GitHub CLI：新登录的令牌默认过期",
+        "title_en": "GitHub CLI: Expiring tokens by default for new sign-ins",
+        "title_original": "GitHub CLI: Expiring tokens by default for new sign-ins",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
+        "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -556,12 +556,12 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
       "story_id": "story_97279ee05680",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "title": "Brex 如何测试 Daybreak 以加快安全审查 / How Brex is testing Daybreak to speed up security reviews",
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "primary_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "source": "OpenAI News",
@@ -569,8 +569,8 @@
       "sources": [
         {
           "id": "4ced644ccf1d78d301a4f2d7da565203688c386b",
-          "title": "How Brex is testing Daybreak to speed up security reviews",
-          "title_zh": null,
+          "title": "Brex 如何测试 Daybreak 以加快安全审查 / How Brex is testing Daybreak to speed up security reviews",
+          "title_zh": "Brex 如何测试 Daybreak 以加快安全审查",
           "title_en": "How Brex is testing Daybreak to speed up security reviews",
           "title_original": "How Brex is testing Daybreak to speed up security reviews",
           "summary": null,
@@ -591,8 +591,8 @@
       "items": [
         {
           "id": "4ced644ccf1d78d301a4f2d7da565203688c386b",
-          "title": "How Brex is testing Daybreak to speed up security reviews",
-          "title_zh": null,
+          "title": "Brex 如何测试 Daybreak 以加快安全审查 / How Brex is testing Daybreak to speed up security reviews",
+          "title_zh": "Brex 如何测试 Daybreak 以加快安全审查",
           "title_en": "How Brex is testing Daybreak to speed up security reviews",
           "title_original": "How Brex is testing Daybreak to speed up security reviews",
           "summary": null,
@@ -608,15 +608,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8063,
-      "importance": 0.8063,
-      "importance_score": 0.8063,
+      "score": 0.8003,
+      "importance": 0.8003,
+      "importance_score": 0.8003,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7459,
+        "recency": 0.7129,
         "story_heat": 0.0
       },
       "category": "official",
@@ -629,8 +629,8 @@
       "latest_at": "2026-12-16T00:00:00Z",
       "primary_item": {
         "id": "4ced644ccf1d78d301a4f2d7da565203688c386b",
-        "title": "How Brex is testing Daybreak to speed up security reviews",
-        "title_zh": null,
+        "title": "Brex 如何测试 Daybreak 以加快安全审查 / How Brex is testing Daybreak to speed up security reviews",
+        "title_zh": "Brex 如何测试 Daybreak 以加快安全审查",
         "title_en": "How Brex is testing Daybreak to speed up security reviews",
         "title_original": "How Brex is testing Daybreak to speed up security reviews",
         "summary": null,
@@ -643,12 +643,99 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
+      }
+    },
+    {
+      "story_id": "story_4fe7d3fb3acb",
+      "title": "企业团队现在支持多达 15,000 名成员 / Enterprise teams now support up to 15,000 members",
+      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+      "primary_url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "6c346bf1314f0d8b9a54cb4afeb3a5cf649fe1e3",
+          "title": "企业团队现在支持多达 15,000 名成员 / Enterprise teams now support up to 15,000 members",
+          "title_zh": "企业团队现在支持多达 15,000 名成员",
+          "title_en": "Enterprise teams now support up to 15,000 members",
+          "title_original": "Enterprise teams now support up to 15,000 members",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T21:24:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "6c346bf1314f0d8b9a54cb4afeb3a5cf649fe1e3",
+          "title": "企业团队现在支持多达 15,000 名成员 / Enterprise teams now support up to 15,000 members",
+          "title_zh": "企业团队现在支持多达 15,000 名成员",
+          "title_en": "Enterprise teams now support up to 15,000 members",
+          "title_original": "Enterprise teams now support up to 15,000 members",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T21:24:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8388,
+      "importance": 0.8388,
+      "importance_score": 0.8388,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9712,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T21:24:56Z",
+      "latest_at": "2026-12-16T21:24:56Z",
+      "primary_item": {
+        "id": "6c346bf1314f0d8b9a54cb4afeb3a5cf649fe1e3",
+        "title": "企业团队现在支持多达 15,000 名成员 / Enterprise teams now support up to 15,000 members",
+        "title_zh": "企业团队现在支持多达 15,000 名成员",
+        "title_en": "Enterprise teams now support up to 15,000 members",
+        "title_original": "Enterprise teams now support up to 15,000 members",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
       "story_id": "story_938671695e87",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "title": "分词器 v1.0.0：更快。正确的。到处。 / tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
       "primary_url": "https://huggingface.co/blog/tokenizers-v1-release",
       "source": "Hugging Face Blog",
@@ -656,8 +743,8 @@
       "sources": [
         {
           "id": "5e8d24ee56fd31123bd8975e3e00619951b05879",
-          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-          "title_zh": null,
+          "title": "分词器 v1.0.0：更快。正确的。到处。 / tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "title_zh": "分词器 v1.0.0：更快。正确的。到处。",
           "title_en": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
           "title_original": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
           "summary": null,
@@ -678,8 +765,8 @@
       "items": [
         {
           "id": "5e8d24ee56fd31123bd8975e3e00619951b05879",
-          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-          "title_zh": null,
+          "title": "分词器 v1.0.0：更快。正确的。到处。 / tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "title_zh": "分词器 v1.0.0：更快。正确的。到处。",
           "title_en": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
           "title_original": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
           "summary": null,
@@ -695,15 +782,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8143,
-      "importance": 0.8143,
-      "importance_score": 0.8143,
+      "score": 0.8083,
+      "importance": 0.8083,
+      "importance_score": 0.8083,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7459,
+        "recency": 0.7129,
         "story_heat": 0.0
       },
       "category": "official",
@@ -716,8 +803,8 @@
       "latest_at": "2026-12-16T00:00:00Z",
       "primary_item": {
         "id": "5e8d24ee56fd31123bd8975e3e00619951b05879",
-        "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-        "title_zh": null,
+        "title": "分词器 v1.0.0：更快。正确的。到处。 / tokenizers v1.0.0: Faster. Correct. Everywhere.",
+        "title_zh": "分词器 v1.0.0：更快。正确的。到处。",
         "title_en": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
         "title_original": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
         "summary": null,
@@ -730,7 +817,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
@@ -782,15 +869,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8063,
-      "importance": 0.8063,
-      "importance_score": 0.8063,
+      "score": 0.8003,
+      "importance": 0.8003,
+      "importance_score": 0.8003,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7459,
+        "recency": 0.7129,
         "story_heat": 0.0
       },
       "category": "official",
@@ -817,30 +904,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
-      "story_id": "story_c170f2013dfd",
-      "title": "GitHub Enterprise Importer 的新 IP 范围 / New IP ranges for GitHub Enterprise Importer",
-      "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
+      "story_id": "story_9efdcf071d12",
+      "title": "通过 REST API 将代码扫描警报分配给代理自动修复 / Assign code scanning alerts to agentic autofix via REST API",
+      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
+      "primary_url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "ce8eb16d71ffe6079e0ae88b611430a17e29583a",
-          "title": "GitHub Enterprise Importer 的新 IP 范围 / New IP ranges for GitHub Enterprise Importer",
-          "title_zh": "GitHub Enterprise Importer 的新 IP 范围",
-          "title_en": "New IP ranges for GitHub Enterprise Importer",
-          "title_original": "New IP ranges for GitHub Enterprise Importer",
+          "id": "327c92e927c77b8d9941b12d57df17040cde2ca8",
+          "title": "通过 REST API 将代码扫描警报分配给代理自动修复 / Assign code scanning alerts to agentic autofix via REST API",
+          "title_zh": "通过 REST API 将代码扫描警报分配给代理自动修复",
+          "title_en": "Assign code scanning alerts to agentic autofix via REST API",
+          "title_original": "Assign code scanning alerts to agentic autofix via REST API",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
+          "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T16:11:41Z",
+          "published_at": "2026-12-16T19:42:21Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -851,33 +938,33 @@
       ],
       "items": [
         {
-          "id": "ce8eb16d71ffe6079e0ae88b611430a17e29583a",
-          "title": "GitHub Enterprise Importer 的新 IP 范围 / New IP ranges for GitHub Enterprise Importer",
-          "title_zh": "GitHub Enterprise Importer 的新 IP 范围",
-          "title_en": "New IP ranges for GitHub Enterprise Importer",
-          "title_original": "New IP ranges for GitHub Enterprise Importer",
+          "id": "327c92e927c77b8d9941b12d57df17040cde2ca8",
+          "title": "通过 REST API 将代码扫描警报分配给代理自动修复 / Assign code scanning alerts to agentic autofix via REST API",
+          "title_zh": "通过 REST API 将代码扫描警报分配给代理自动修复",
+          "title_en": "Assign code scanning alerts to agentic autofix via REST API",
+          "title_original": "Assign code scanning alerts to agentic autofix via REST API",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
+          "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T16:11:41Z",
+          "published_at": "2026-12-16T19:42:21Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8336,
-      "importance": 0.8336,
-      "importance_score": 0.8336,
+      "score": 0.8346,
+      "importance": 0.8346,
+      "importance_score": 0.8346,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9424,
+        "recency": 0.9475,
         "story_heat": 0.0
       },
       "category": "official",
@@ -886,17 +973,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T16:11:41Z",
-      "latest_at": "2026-12-16T16:11:41Z",
+      "earliest_at": "2026-12-16T19:42:21Z",
+      "latest_at": "2026-12-16T19:42:21Z",
       "primary_item": {
-        "id": "ce8eb16d71ffe6079e0ae88b611430a17e29583a",
-        "title": "GitHub Enterprise Importer 的新 IP 范围 / New IP ranges for GitHub Enterprise Importer",
-        "title_zh": "GitHub Enterprise Importer 的新 IP 范围",
-        "title_en": "New IP ranges for GitHub Enterprise Importer",
-        "title_original": "New IP ranges for GitHub Enterprise Importer",
+        "id": "327c92e927c77b8d9941b12d57df17040cde2ca8",
+        "title": "通过 REST API 将代码扫描警报分配给代理自动修复 / Assign code scanning alerts to agentic autofix via REST API",
+        "title_zh": "通过 REST API 将代码扫描警报分配给代理自动修复",
+        "title_en": "Assign code scanning alerts to agentic autofix via REST API",
+        "title_original": "Assign code scanning alerts to agentic autofix via REST API",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
+        "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -904,7 +991,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
@@ -956,15 +1043,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7432,
-      "importance": 0.7432,
-      "importance_score": 0.7432,
+      "score": 0.7363,
+      "importance": 0.7363,
+      "importance_score": 0.7363,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8645,
+        "recency": 0.8262,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -989,94 +1076,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
-      }
-    },
-    {
-      "story_id": "story_9531dc68afab",
-      "title": "使用 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API",
-      "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "53356fe7bb2aa55931b47edadb6b005e5af22331",
-          "title": "使用 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API",
-          "title_zh": "使用 REST API 下载 GitHub Enterprise Server 许可证",
-          "title_en": "Download GitHub Enterprise Server licenses with the REST API",
-          "title_original": "Download GitHub Enterprise Server licenses with the REST API",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T14:49:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "53356fe7bb2aa55931b47edadb6b005e5af22331",
-          "title": "使用 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API",
-          "title_zh": "使用 REST API 下载 GitHub Enterprise Server 许可证",
-          "title_en": "Download GitHub Enterprise Server licenses with the REST API",
-          "title_original": "Download GitHub Enterprise Server licenses with the REST API",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T14:49:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8303,
-      "importance": 0.8303,
-      "importance_score": 0.8303,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.924,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T14:49:35Z",
-      "latest_at": "2026-12-16T14:49:35Z",
-      "primary_item": {
-        "id": "53356fe7bb2aa55931b47edadb6b005e5af22331",
-        "title": "使用 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API",
-        "title_zh": "使用 REST API 下载 GitHub Enterprise Server 许可证",
-        "title_en": "Download GitHub Enterprise Server licenses with the REST API",
-        "title_original": "Download GitHub Enterprise Server licenses with the REST API",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
@@ -1128,15 +1128,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7432,
-      "importance": 0.7432,
-      "importance_score": 0.7432,
+      "score": 0.7363,
+      "importance": 0.7363,
+      "importance_score": 0.7363,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8645,
+        "recency": 0.8262,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1161,30 +1161,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
-      "story_id": "story_882e616c91e4",
-      "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
-      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+      "story_id": "story_c170f2013dfd",
+      "title": "GitHub Enterprise Importer 的新 IP 范围 / New IP ranges for GitHub Enterprise Importer",
+      "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
+      "primary_url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
-          "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
-          "title_zh": "每周计划对代码仓库进行 AI 扫描",
-          "title_en": "Weekly scheduled AI scans for repositories",
-          "title_original": "Weekly scheduled AI scans for repositories",
+          "id": "ce8eb16d71ffe6079e0ae88b611430a17e29583a",
+          "title": "GitHub Enterprise Importer 的新 IP 范围 / New IP ranges for GitHub Enterprise Importer",
+          "title_zh": "GitHub Enterprise Importer 的新 IP 范围",
+          "title_en": "New IP ranges for GitHub Enterprise Importer",
+          "title_original": "New IP ranges for GitHub Enterprise Importer",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+          "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T11:50:25Z",
+          "published_at": "2026-12-16T16:11:41Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1195,33 +1195,33 @@
       ],
       "items": [
         {
-          "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
-          "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
-          "title_zh": "每周计划对代码仓库进行 AI 扫描",
-          "title_en": "Weekly scheduled AI scans for repositories",
-          "title_original": "Weekly scheduled AI scans for repositories",
+          "id": "ce8eb16d71ffe6079e0ae88b611430a17e29583a",
+          "title": "GitHub Enterprise Importer 的新 IP 范围 / New IP ranges for GitHub Enterprise Importer",
+          "title_zh": "GitHub Enterprise Importer 的新 IP 范围",
+          "title_en": "New IP ranges for GitHub Enterprise Importer",
+          "title_original": "New IP ranges for GitHub Enterprise Importer",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+          "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T11:50:25Z",
+          "published_at": "2026-12-16T16:11:41Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8233,
-      "importance": 0.8233,
-      "importance_score": 0.8233,
+      "score": 0.8261,
+      "importance": 0.8261,
+      "importance_score": 0.8261,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.885,
+        "recency": 0.9007,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1230,17 +1230,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T11:50:25Z",
-      "latest_at": "2026-12-16T11:50:25Z",
+      "earliest_at": "2026-12-16T16:11:41Z",
+      "latest_at": "2026-12-16T16:11:41Z",
       "primary_item": {
-        "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
-        "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
-        "title_zh": "每周计划对代码仓库进行 AI 扫描",
-        "title_en": "Weekly scheduled AI scans for repositories",
-        "title_original": "Weekly scheduled AI scans for repositories",
+        "id": "ce8eb16d71ffe6079e0ae88b611430a17e29583a",
+        "title": "GitHub Enterprise Importer 的新 IP 范围 / New IP ranges for GitHub Enterprise Importer",
+        "title_zh": "GitHub Enterprise Importer 的新 IP 范围",
+        "title_en": "New IP ranges for GitHub Enterprise Importer",
+        "title_original": "New IP ranges for GitHub Enterprise Importer",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+        "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -1248,7 +1248,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
@@ -1300,15 +1300,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7432,
-      "importance": 0.7432,
-      "importance_score": 0.7432,
+      "score": 0.7363,
+      "importance": 0.7363,
+      "importance_score": 0.7363,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8645,
+        "recency": 0.8262,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1333,30 +1333,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
-      "story_id": "story_379079acd816",
-      "title": "秘密扫描为 Datadog 和西门子添加了探测器 / Secret scanning adds detectors for Datadog and Siemens",
-      "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+      "story_id": "story_9531dc68afab",
+      "title": "使用 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API",
+      "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "29ae261bebc840fbde8aa3d7ffbd58681c98ffea",
-          "title": "秘密扫描为 Datadog 和西门子添加了探测器 / Secret scanning adds detectors for Datadog and Siemens",
-          "title_zh": "秘密扫描为 Datadog 和西门子添加了探测器",
-          "title_en": "Secret scanning adds detectors for Datadog and Siemens",
-          "title_original": "Secret scanning adds detectors for Datadog and Siemens",
+          "id": "53356fe7bb2aa55931b47edadb6b005e5af22331",
+          "title": "使用 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API",
+          "title_zh": "使用 REST API 下载 GitHub Enterprise Server 许可证",
+          "title_en": "Download GitHub Enterprise Server licenses with the REST API",
+          "title_original": "Download GitHub Enterprise Server licenses with the REST API",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+          "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T02:20:04Z",
+          "published_at": "2026-12-16T14:49:35Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1367,33 +1367,33 @@
       ],
       "items": [
         {
-          "id": "29ae261bebc840fbde8aa3d7ffbd58681c98ffea",
-          "title": "秘密扫描为 Datadog 和西门子添加了探测器 / Secret scanning adds detectors for Datadog and Siemens",
-          "title_zh": "秘密扫描为 Datadog 和西门子添加了探测器",
-          "title_en": "Secret scanning adds detectors for Datadog and Siemens",
-          "title_original": "Secret scanning adds detectors for Datadog and Siemens",
+          "id": "53356fe7bb2aa55931b47edadb6b005e5af22331",
+          "title": "使用 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API",
+          "title_zh": "使用 REST API 下载 GitHub Enterprise Server 许可证",
+          "title_en": "Download GitHub Enterprise Server licenses with the REST API",
+          "title_original": "Download GitHub Enterprise Server licenses with the REST API",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+          "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T02:20:04Z",
+          "published_at": "2026-12-16T14:49:35Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8029,
-      "importance": 0.8029,
-      "importance_score": 0.8029,
+      "score": 0.8229,
+      "importance": 0.8229,
+      "importance_score": 0.8229,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7714,
+        "recency": 0.883,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1402,17 +1402,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T02:20:04Z",
-      "latest_at": "2026-12-16T02:20:04Z",
+      "earliest_at": "2026-12-16T14:49:35Z",
+      "latest_at": "2026-12-16T14:49:35Z",
       "primary_item": {
-        "id": "29ae261bebc840fbde8aa3d7ffbd58681c98ffea",
-        "title": "秘密扫描为 Datadog 和西门子添加了探测器 / Secret scanning adds detectors for Datadog and Siemens",
-        "title_zh": "秘密扫描为 Datadog 和西门子添加了探测器",
-        "title_en": "Secret scanning adds detectors for Datadog and Siemens",
-        "title_original": "Secret scanning adds detectors for Datadog and Siemens",
+        "id": "53356fe7bb2aa55931b47edadb6b005e5af22331",
+        "title": "使用 REST API 下载 GitHub Enterprise Server 许可证 / Download GitHub Enterprise Server licenses with the REST API",
+        "title_zh": "使用 REST API 下载 GitHub Enterprise Server 许可证",
+        "title_en": "Download GitHub Enterprise Server licenses with the REST API",
+        "title_original": "Download GitHub Enterprise Server licenses with the REST API",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+        "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -1420,7 +1420,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
@@ -1472,15 +1472,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7384,
-      "importance": 0.7384,
-      "importance_score": 0.7384,
+      "score": 0.7317,
+      "importance": 0.7317,
+      "importance_score": 0.7317,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8379,
+        "recency": 0.8008,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1505,7 +1505,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
+      }
+    },
+    {
+      "story_id": "story_882e616c91e4",
+      "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
+      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
+          "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
+          "title_zh": "每周计划对代码仓库进行 AI 扫描",
+          "title_en": "Weekly scheduled AI scans for repositories",
+          "title_original": "Weekly scheduled AI scans for repositories",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T11:50:25Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
+          "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
+          "title_zh": "每周计划对代码仓库进行 AI 扫描",
+          "title_en": "Weekly scheduled AI scans for repositories",
+          "title_original": "Weekly scheduled AI scans for repositories",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-16T11:50:25Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8162,
+      "importance": 0.8162,
+      "importance_score": 0.8162,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8458,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-16T11:50:25Z",
+      "latest_at": "2026-12-16T11:50:25Z",
+      "primary_item": {
+        "id": "bc69926c5b4c1e851206df1bc00eab1d1e3d11cd",
+        "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
+        "title_zh": "每周计划对代码仓库进行 AI 扫描",
+        "title_en": "Weekly scheduled AI scans for repositories",
+        "title_original": "Weekly scheduled AI scans for repositories",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
@@ -1590,15 +1677,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6331,
-      "importance": 0.6331,
-      "importance_score": 0.6331,
+      "score": 0.6258,
+      "importance": 0.6258,
+      "importance_score": 0.6258,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5472,
         "source_tier": 0.58,
         "ai_relevance": 0.76,
-        "recency": 0.913,
+        "recency": 0.8726,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1623,94 +1710,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
-      }
-    },
-    {
-      "story_id": "story_c52541a6b065",
-      "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
-      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "ce1b10601e63c10f9b7e90a57c859a1305c3372b",
-          "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
-          "title_zh": "按需秘密扫描扩展到 VS Code Chat",
-          "title_en": "On-demand secret scanning expands to VS Code Chat",
-          "title_original": "On-demand secret scanning expands to VS Code Chat",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T02:12:13Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "ce1b10601e63c10f9b7e90a57c859a1305c3372b",
-          "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
-          "title_zh": "按需秘密扫描扩展到 VS Code Chat",
-          "title_en": "On-demand secret scanning expands to VS Code Chat",
-          "title_original": "On-demand secret scanning expands to VS Code Chat",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T02:12:13Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8026,
-      "importance": 0.8026,
-      "importance_score": 0.8026,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.77,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T02:12:13Z",
-      "latest_at": "2026-12-16T02:12:13Z",
-      "primary_item": {
-        "id": "ce1b10601e63c10f9b7e90a57c859a1305c3372b",
-        "title": "按需秘密扫描扩展到 VS Code Chat / On-demand secret scanning expands to VS Code Chat",
-        "title_zh": "按需秘密扫描扩展到 VS Code Chat",
-        "title_en": "On-demand secret scanning expands to VS Code Chat",
-        "title_original": "On-demand secret scanning expands to VS Code Chat",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     },
     {
@@ -1762,15 +1762,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7384,
-      "importance": 0.7384,
-      "importance_score": 0.7384,
+      "score": 0.7317,
+      "importance": 0.7317,
+      "importance_score": 0.7317,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8379,
+        "recency": 0.8008,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1795,7 +1795,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-16T20:22:28.151151Z"
+        "scored_at": "2026-12-16T23:30:05.001210Z"
       }
     }
   ]
