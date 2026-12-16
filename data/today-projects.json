@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T12:28:30.919997Z",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-16T20:21:58.624421Z",
+  "date": "2026-12-17",
   "total_items": 4,
   "items": [
     {
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-16T12:24:50.380051Z"
+      "observed_at": "2026-12-16T20:18:13.303624Z"
     },
     {
-      "id": "project_2a0229c90de9",
-      "project_name": "Paradev Cloud",
-      "url": "https://www.producthunt.com/products/superset-5",
-      "summary": "Run your coding agents in cloud workspaces",
+      "id": "project_18dc00d825ba",
+      "project_name": "Final Call",
+      "url": "https://www.producthunt.com/products/final-call",
+      "summary": "Fullscreen meeting alarm and notch teleprompter for Mac",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Run your coding agents in cloud workspaces」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Run your coding agents in cloud workspaces\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-09T00:08:54Z",
-      "updated_at": "2026-12-16T12:22:48Z",
+      "recommend_reason_zh": "体验它主打的「Fullscreen meeting alarm and notch teleprompter for Mac」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Fullscreen meeting alarm and notch teleprompter for Mac\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-11-21T18:17:34Z",
+      "updated_at": "2026-12-16T19:33:53Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-16T12:28:21.230545Z"
+      "observed_at": "2026-12-16T20:21:49.088163Z"
     },
     {
       "id": "project_8898dc1fb352",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-16T12:24:50.380051Z"
+      "observed_at": "2026-12-16T20:18:13.303624Z"
     },
     {
-      "id": "project_6fb0cb685d0e",
-      "project_name": "Gleap 2",
-      "url": "https://www.producthunt.com/products/gleap",
-      "summary": "AI agents that turn user support tickets into merged code",
+      "id": "project_f471f1bd9b14",
+      "project_name": "Kea by Heard Labs",
+      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "summary": "Your AI teammate who gets stuff done",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「AI agents that turn user support tickets into merged code」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"AI agents that turn user support tickets into merged code\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-09T09:57:00Z",
-      "updated_at": "2026-12-16T12:27:45Z",
+      "recommend_reason_zh": "体验它主打的「Your AI teammate who gets stuff done」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Your AI teammate who gets stuff done\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-15T06:21:12Z",
+      "updated_at": "2026-12-16T20:20:37Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-16T12:28:21.230545Z"
+      "observed_at": "2026-12-16T20:21:49.088163Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 12,
-      "duration_ms": 251,
+      "duration_ms": 1146,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 119,
+      "duration_ms": 155,
       "error": null
     }
   ]
